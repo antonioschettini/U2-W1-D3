@@ -116,7 +116,7 @@
     width: 100%;
   }
 }
-@media screen and (max-width: 576px) {
+@media screen and (max-width: 578px) {
   .card {
     width: 350px;
   }
@@ -208,6 +208,9 @@
     justify-content: center;
     align-items: center;
     order: -1;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
   }
 
   h1 {
@@ -216,11 +219,11 @@
 
   #card-grid {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
+    flex-wrap: nowrap;
+    justify-content: space-around;
   }
   .card {
-    width: 150px;
+    width: 240px;
     background-color: #fdf8e1;
     border-radius: 80px;
     overflow: hidden;
@@ -273,11 +276,15 @@
 
   .footer-grid {
     background-color: #fbf7e3;
-    padding: 0.5em 1em;
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 1.5em;
     border-radius: 20px;
   }
 
   .footer-grid img {
-    width: 100%;
+    width: 50%;
+    order: -1;
+    margin-right: 1em;
   }
 }
