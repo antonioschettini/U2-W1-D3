@@ -1,7 +1,11 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: brown;
+}
 header {
   background-color: #fbf7e3;
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   padding: 1em;
   border-radius: 20px;
 }
@@ -23,10 +27,71 @@ header a {
 
 header img {
   width: 20px;
+  margin-right: 1em;
 }
 span:nth-child(3) {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 1em;
+}
+
+h1 {
+  text-align: left;
+}
+
+#card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+}
+.card {
+  width: 300px;
+  background-color: #fdf8e1;
+  border-radius: 80px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.text-content h4 {
+  margin: 0;
+  color: #5c2e00;
+  font-size: 1.4rem;
+}
+
+.text-content p {
+  margin: 0;
+  color: #8b4513;
+}
+
+.price {
+  font-size: 1.4rem;
+  color: #5c2e00;
+}
+
+.add-btn {
+  background-color: #f3df85;
+  color: #5c2e00;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
 }
